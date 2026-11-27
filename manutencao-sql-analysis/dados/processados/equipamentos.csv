@@ -1,0 +1,7 @@
+id,tag,descricao,area,criticidade,regime,inicio_operacao
+E01,B-101,Bomba centrífuga de alimentação,Utilidades,A,24x7,2020-03-01
+E02,B-102,Bomba centrífuga reserva (standby),Utilidades,B,24x7,2020-03-01
+E03,C-201,Compressor de ar comprimido,Utilidades,A,16h_util,2019-07-01
+E04,M-301,Motor da esteira principal,Produção,B,16h_util,2021-01-15
+E05,T-401,Tanque agitador de produto,Produção,C,24x7,2018-05-10
+E06,V-501,Válvula de controle de vazão,Produção,A,24x7,2026-03-05

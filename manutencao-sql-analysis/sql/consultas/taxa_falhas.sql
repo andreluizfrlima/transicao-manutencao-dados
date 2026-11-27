@@ -1,0 +1,3 @@
+-- PERGUNTA: qual a taxa de falhas (lambda) por hora de operação?
+-- DEFINIÇÃO: n_falhas / horas_operacao.
+-- SAÍDA: tag, falhas_por_hora

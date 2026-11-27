@@ -1,0 +1,2 @@
+-- PERGUNTA: quantas OS estão abertas ou em execução por equipamento e no total?
+-- SAÍDA: chave, os_abertas (equipamentos com backlog > 0 + linha 'TOTAL')

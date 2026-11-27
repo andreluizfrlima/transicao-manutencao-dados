@@ -1,0 +1,2 @@
+-- PERGUNTA: qual o custo total de manutenção por área fabril?
+-- SAÍDA: area, custo_total

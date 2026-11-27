@@ -1,0 +1,2 @@
+-- PERGUNTA: proporção entre ordens preventivas e corretivas?
+-- SAÍDA: tipo, n_os

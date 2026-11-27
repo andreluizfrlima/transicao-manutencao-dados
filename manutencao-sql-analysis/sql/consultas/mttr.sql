@@ -1,0 +1,3 @@
+-- PERGUNTA: qual o tempo médio para reparo de cada equipamento no período?
+-- DEFINIÇÃO: ver ADR-001 D2 (considerar apenas corretivas concluídas com reparo efetivo).
+-- SAÍDA: tag, n_reparos, mttr_horas

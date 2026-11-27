@@ -1,0 +1,6 @@
+-- PERGUNTA: qual o tempo médio entre falhas de cada equipamento no período?
+-- DEFINIÇÃO: ver ADR-001 D1, D3, D4 (preencher antes de escrever o SQL).
+-- SAÍDA: tag, horas_operacao, n_falhas, mtbf_horas
+-- 1ª coluna = tag. Uma linha por equipamento. NULL se indeterminado (nunca 0).
+-- NÃO QUERO: SELECT *, divisão por zero silenciosa, COALESCE(...,0) em ausência de dado.
+-- PRONTO QUANDO: pytest -q passa para as linhas 'mtbf' do gabarito.

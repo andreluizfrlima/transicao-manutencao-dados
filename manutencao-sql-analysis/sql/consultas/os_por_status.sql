@@ -1,0 +1,2 @@
+-- PERGUNTA: distribuição do número de ordens de serviço por status?
+-- SAÍDA: status, n_os

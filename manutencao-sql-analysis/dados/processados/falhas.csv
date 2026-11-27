@@ -1,0 +1,13 @@
+id,os,data_falha,categoria,descricao,impacto
+F01,OS1002,2026-01-15 06:00,Mecânica,Desgaste do mancal,Alto
+F02,OS1003,2026-02-03 09:00,Mecânica,Ruptura do acoplamento,Alto
+F03,OS1004,2026-03-10 07:00,Mecânica,Desbalanceamento do rotor,Alto
+F04,OS1004,2026-03-10 07:00,Elétrica,Sensor de vibração com leitura intermitente,Médio
+F05,OS1005,2026-03-28 14:00,Mecânica,Vazamento no selo mecânico,Alto
+F06,OS1007,2026-03-02 10:00,Elétrica,Contator não selou,Médio
+F07,OS1008,2026-02-11 09:00,Instrumentação,Alarme de temperatura sem falha confirmada,Baixo
+F08,OS1009,2026-03-16 08:00,Elétrica,Motor queimado,Alto
+F09,OS1011,2026-01-22 13:00,Mecânica,Desalinhamento do conjunto,Médio
+F10,OS1012,2026-03-30 16:00,Mecânica,Rolamento com ruído anormal,Alto
+F11,OS1014,2026-02-25 09:00,Elétrica,Fusível aberto,Baixo
+F12,OS1016,2026-03-18 10:00,Instrumentação,Válvula travada,Médio

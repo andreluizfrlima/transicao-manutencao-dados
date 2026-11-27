@@ -1,0 +1,3 @@
+-- PERGUNTA: qual a disponibilidade operacional de cada equipamento?
+-- DEFINIÇÃO: ver ADR-001 D6, D7 (horas de operação vs paradas registradas).
+-- SAÍDA: tag, disponibilidade

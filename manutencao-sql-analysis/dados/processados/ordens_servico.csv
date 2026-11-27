@@ -1,0 +1,17 @@
+os,data_abertura,data_fechamento,equipamento,tipo,status,observacao
+OS1001,2026-01-08 08:00,2026-01-08 12:00,E01,Preventiva,Concluida,Inspeção e troca de filtro
+OS1002,2026-01-15 06:00,2026-01-15 18:00,E01,Corretiva,Concluida,Vibração alta no mancal
+OS1003,2026-02-03 09:00,2026-02-05 15:00,E01,Corretiva,Concluida,Quebra do acoplamento; aguardou peça 2 dias
+OS1004,2026-03-10 07:00,2026-03-10 10:00,E01,Corretiva,Concluida,Parada por vibração; dois modos de falha na mesma intervenção
+OS1005,2026-03-28 14:00,,E01,Corretiva,Aberta,Vazamento no selo; equipamento opera com restrição, sem parada
+OS1006,2026-01-20 08:00,2026-01-20 10:00,E02,Preventiva,Concluida,Lubrificação programada
+OS1007,2026-03-02 10:00,2026-03-02 13:00,E02,Corretiva,Concluida,Falha no contator durante teste de reserva
+OS1008,2026-02-11 09:00,,E03,Corretiva,Cancelada,Alarme de alta temperatura; inspeção não confirmou falha funcional
+OS1009,2026-03-16 08:00,2026-03-16 20:00,E03,Corretiva,Concluida,Queima do motor elétrico de acionamento
+OS1010,2026-01-05 08:00,2026-01-05 16:00,E03,Preventiva,Concluida,Troca de óleo e filtros
+OS1011,2026-01-22 13:00,2026-01-23 09:00,E04,Corretiva,Concluida,Desalinhamento; reparo atravessou a noite
+OS1012,2026-03-30 16:00,,E04,Corretiva,Em Execucao,Rolamento ruidoso; intervenção em andamento no fim do período
+OS1013,2026-02-18 08:00,2026-02-18 11:00,E04,Preventiva,Concluida,Reaperto e inspeção termográfica
+OS1014,2026-02-25 09:00,2026-02-25 10:00,E04,Corretiva,Concluida,Troca de fusível; custo não lançado no sistema
+OS1015,2026-02-09 08:00,2026-02-09 12:00,E05,Preventiva,Concluida,Inspeção do agitador
+OS1016,2026-03-18 10:00,2026-03-18 11:00,E06,Corretiva,Concluida,Válvula travada em posição; comissionamento recente

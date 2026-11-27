@@ -1,0 +1,17 @@
+num_os,tag_equipamento,data_solicitacao,data_conclusao,tipo_manut,status_os,obs_sintoma,custo_mo,custo_pecas,custo_serv
+OS1001,B101,08/01/2026 08:00,08/01/2026 12:00,Preventiva,Concluida,Inspeção e troca de filtro,R$ 300.00,0.00,0
+OS1002,B-101,2026-01-15 06:00,2026-01-15 18:00,Corretiva,Concluida,Vibração alta no mancal,600.00,400.00,0
+OS1003,B101,03/02/2026 09:00,05/02/2026 15:00,Corretiva,Concluida,Quebra do acoplamento; aguardou peça 2 dias,R$ 1.200,00,2500,300
+OS1004,B-101,2026-03-10 07:00,2026-03-10 10:00,Corretiva,Concluida,Parada por vibração; dois modos de falha,200,150,0
+OS1005,B-101,28/03/2026 14:00,,Corretiva,Aberta,Vazamento no selo; opera com restrição,,,
+OS1006,B-102,20/01/2026 08:00,20/01/2026 10:00,Preventiva,Concluida,Lubrificação programada,100,50,0
+OS1007,B102,02/03/2026 10:00,02/03/2026 13:00,Corretiva,Concluida,Falha no contator durante teste de reserva,150,100,0
+OS1008,C201,11/02/2026 09:00,,Corretiva,Cancelada,Alarme de alta temperatura sem falha funcional,,,
+OS1009,C-201,16/03/2026 08:00,16/03/2026 20:00,Corretiva,Concluida,Queima do motor elétrico de acionamento,800,1500,200
+OS1010,C-201,05/01/2026 08:00,05/01/2026 16:00,Preventiva,Concluida,Troca de óleo e filtros,400,250,0
+OS1011,M301,22/01/2026 13:00,23/01/2026 09:00,Corretiva,Concluida,Desalinhamento; reparo atravessou a noite,900,300,150
+OS1012,M-301,30/03/2026 16:00,,Corretiva,Em Execucao,Rolamento ruidoso; intervenção em andamento,,,
+OS1013,M-301,18/02/2026 08:00,18/02/2026 11:00,Preventiva,Concluida,Reaperto e inspeção termográfica,150,0,0
+OS1014,M301,25/02/2026 09:00,25/02/2026 10:00,Corretiva,Concluida,Troca de fusível; custo não lançado no sistema,,,
+OS1015,T401,09/02/2026 08:00,09/02/2026 12:00,Preventiva,Concluida,Inspeção do agitador,200,0,0
+OS1016,V501,18/03/2026 10:00,18/03/2026 11:00,Corretiva,Concluida,Válvula travada em posição; comissionamento recente,100,80,0

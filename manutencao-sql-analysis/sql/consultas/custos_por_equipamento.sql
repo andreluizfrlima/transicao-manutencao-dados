@@ -1,0 +1,3 @@
+-- PERGUNTA: qual o custo total (mão de obra + peças + serviços) por equipamento?
+-- CUIDADO: prevenir fan-out por JOIN com falhas múltiplas (OS1004).
+-- SAÍDA: tag, custo_total

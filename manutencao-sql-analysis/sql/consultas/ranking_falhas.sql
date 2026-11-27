@@ -1,0 +1,2 @@
+-- PERGUNTA: qual o ranking de falhas por categoria (Pareto)?
+-- SAÍDA: categoria, n_falhas
