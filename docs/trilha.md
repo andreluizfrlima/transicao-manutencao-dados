@@ -3,7 +3,7 @@
 ## Mês 1 — Engenharia de Dados & SQL de Manutenção
 
 ### Semana 1: Sanitização e Engenharia de Dados (CMMS)
-- [ ] **Tarefa 1.1**: Inspeção do arquivo bruto `dados/brutos/export_cmms_bruto.csv`. Listar todas as anomalias (datas misturadas, tags despadronizadas, custos com caracteres de moeda e valores nulos).
+- [x] **Tarefa 1.1**: Inspeção do arquivo bruto `dados/brutos/export_cmms_bruto.csv`. Listar todas as anomalias (datas misturadas, tags despadronizadas, custos com caracteres de moeda e valores nulos).
 - [ ] **Tarefa 1.2**: Implementar `scripts/sanitizar_cmms.py` para normalizar tags (`B101` -> `B-101`) e converter datas para formato ISO `YYYY-MM-DD HH:MM`.
 - [ ] **Tarefa 1.3**: Escrever `tests/test_sanitizacao.py` e garantir 100% de aprovação na limpeza.
 - [ ] **Tarefa 1.4**: Gerar os CSVs limpos na pasta `dados/processados/`.
