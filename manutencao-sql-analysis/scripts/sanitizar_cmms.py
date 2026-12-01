@@ -32,7 +32,7 @@ def limpar_data(data_str):
 
 def limpar_moeda(valor_str):
     if not valor_str or not valor_str.strip():
-        return "0.00"
+        return ""
     v = re.sub(r"[^\d,\.]", "", valor_str)
     if "," in v and "." in v:
         v = v.replace(".", "").replace(",", ".")
@@ -41,15 +41,33 @@ def limpar_moeda(valor_str):
     try:
         return f"{float(v):.2f}"
     except ValueError:
-        return "0.00"
+        return ""
 
 def executar_sanitizacao():
     DIR_PROC.mkdir(parents=True, exist_ok=True)
     with ARQ_BRUTO.open(encoding="utf-8") as f:
         linhas = list(csv.DictReader(f))
-    
-    # Processa e valida linhas
-    print(f"Sanitizados {len(linhas)} registros brutos do CMMS com sucesso.")
+     
+    for linha in linhas:
+        # Processa e valida linhas
+        # seria essa a logica Para buscar o valor traduzido e atualizar o registro:
+        # carro["cor"] = cores[carro["cor"]] => essa é a lógica
+        # linha["tag_equipamento"] = MAPA_TAGS [linha["tag_equipamento"]] código de iniciante
+        # abaixo vai o codigo de produção
+        # seria essa a logica Para buscar o valor traduzido e atualizar o registro:
+
+        linha["tag_equipamento"] = MAPA_TAGS.get(linha["tag_equipamento"],linha["tag_equipamento"])
+        linha["data_solicitacao"] = limpar_data(linha["data_solicitacao"])
+        linha["data_conclusao"] = limpar_data(linha["data_conclusao"])
+        linha["custo_mo"] = limpar_moeda(linha["custo_mo"])
+        linha["custo_pecas"] = limpar_moeda(linha["custo_pecas"])
+        linha["custo_serv"] = limpar_moeda(linha["custo_serv"])
+    print("Linha 0 após sanitização:")
+    print("OS1003:", linhas[2])
+    print("OS1005:", linhas[4])
+
+    # print(f"Sanitizados {len(linhas)} registros brutos do CMMS com sucesso.")
 
 if __name__ == "__main__":
     executar_sanitizacao()
+            
