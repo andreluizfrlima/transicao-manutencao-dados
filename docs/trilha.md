@@ -28,3 +28,14 @@
 ### Semana 5: Buffer Week & Revisão Pública
 - [ ] **Tarefa 5.1**: Elaborar README técnico completo com erratas e memória de cálculo.
 - [ ] **Tarefa 5.2**: Prova sem IA (45 min): escrever um JOIN de 3 tabelas e explicar o plano de execução (EXPLAIN).
+
+---
+
+## Bloco do dia — 2026-12-01 (3h) — Semana 1
+Ordem TDD: o oráculo da 1.2 nasce antes do conserto.
+
+- [ ] **T1 (30 min)** Dois testes novos em `tests/test_sanitizacao.py`: (a) toda linha lida tem a mesma contagem de campos do cabeçalho; (b) campo monetário vazio não vira `0`.
+- [ ] **T2 (1h30)** Fechar 1.2: tratar a `OS1003` e gravar as 5 saídas em `dados/processados/` pelo script. Verde = T1 passando.
+- [ ] **T3 (1h)** Remover sobras de depuração, rodar `pytest tests/test_sanitizacao.py` (não a suíte inteira), commit e linha no `log-progresso.md`.
+
+**Fecho de 2026-12-01:** T1, T2 e T3 não iniciadas — nenhum arquivo em `tests/` ou `scripts/` mudou. Antes do código, falta o ADR em `docs/decisoes/`.

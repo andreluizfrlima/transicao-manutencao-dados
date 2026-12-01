@@ -5,9 +5,22 @@
 - **Status:** Semana 1 em andamento (Tarefa 1.1 concluída; Tarefa 1.2 em WIP).
 - **Horas acumuladas:** 4.5h (Semana 1: 4.5h / meta: 12h-14h)
 - **Gabarito:** 0/18 linhas preenchidas.
-- **CI:** Pendente de inicialização no GitHub.
-- **Testes (verificado em 01/12):** `4 passed, 30 skipped` — os skips vêm da ausência dos CSVs em `dados/processados/`, não de falha.
-- **Próximo passo:** Finalizar Tarefa 1.2 em `scripts/sanitizar_cmms.py` (escolher o tratamento da linha `OS1003`, remover as sobras de depuração e persistir os CSVs limpos em `dados/processados/`).
+- **Testes (verificado em 01/12):** `4 passed, 30 skipped` — os skips vêm de `conftest.py:11` (`password authentication failed for user "postgres"`), não de ausência de CSV.
+- **CI:** `ci.yml` versionado em `manutencao-sql-analysis/.github/workflows/`; nenhuma execução no GitHub (`gh run list` vazio) — caminho fora da raiz.
+- **Próximo passo:** escrever `docs/decisoes/ADR-001-definicoes.md` (regra de linha não conforme + destino do rejeitado) antes de voltar ao código da 1.2.
+
+## Sessão: 2026-12-01 (3h)
+- **Horas por balde:** revisão 2h (desenho do tratamento de linha não conforme e discussão de RFC 4180); leitura/uso+doc 1h (saída do script, contagem de campos do bruto, versões do ADR). Construção: 0h.
+- **Tarefas concluídas:** nenhuma. T1, T2 e T3 do bloco do dia seguem abertas.
+- **Tarefas não concluídas:** T1 (testes que reprovam), T2 (tratamento da `OS1003` + gravação em `dados/processados/`), T3 (limpeza + commit). `tests/` e `scripts/` intocados hoje.
+- **Estado verificado:** `pytest -q` no `.venv` de `manutencao-sql-analysis/` → `4 passed, 30 skipped`; `git status` limpo exceto `docs/trilha.md` e este log.
+- **ADR:** nenhuma decisão fechada. `docs/decisoes/` não existe; o texto do ADR existe só na conversa e, na última versão, ainda contém (a) passo de "correção conforme RFC 4180" sobre linha já malformada e (b) união ao processado por append.
+- **Erros do agente (corrigidos nesta sessão):**
+  - Linha do Registro Geral atribuía os 30 skips a "ausência dos CSVs em `dados/processados/`". Causa real: `conftest.py:11`, `password authentication failed for user "postgres"`. Teste vence log.
+  - Análise do arquivo bruto tratou só a vírgula como símbolo conflitante, e ignorou `.` (milhar), `;` (dentro de `obs_sintoma`) e `R$` (prefixo). Corrigido pelo aluno.
+- **CI:** `ci.yml` está versionado, mas em `manutencao-sql-analysis/.github/workflows/`, e `gh run list` não retorna nenhuma execução. GitHub só lê `.github/workflows` na raiz do repositório — o workflow nunca vai disparar nesse caminho.
+- **Custo de API:** não medido.
+- **Próximo passo (um, pequeno):** escrever `docs/decisoes/ADR-001-definicoes.md` com a regra de linha não conforme e o destino do rejeitado.
 
 ---
 

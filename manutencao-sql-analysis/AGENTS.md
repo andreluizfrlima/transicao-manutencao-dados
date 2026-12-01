@@ -21,4 +21,5 @@ Você NÃO decide por mim e nunca diz "está pronto" sem eu conferir.
     pytest -q          # roda os testes de integridade e indicadores
 
 ## Armadilhas já encontradas
-- (vazio)
+- Antes de concluir que um símbolo quebra o CSV, inventarie **todos** os símbolos que disputam função no arquivo (separador, decimal, milhar, prefixo de moeda, delimitador dentro de texto livre). Diagnóstico de um símbolo só deixa os outros invisíveis.
+- `pytest -q` em `skipped` não significa "faltam arquivos": leia a mensagem do skip. Aqui os 30 skips são `conftest.py:11`, falha de autenticação no Postgres.
