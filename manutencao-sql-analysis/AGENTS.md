@@ -23,3 +23,5 @@ Você NÃO decide por mim e nunca diz "está pronto" sem eu conferir.
 ## Armadilhas já encontradas
 - Antes de concluir que um símbolo quebra o CSV, inventarie **todos** os símbolos que disputam função no arquivo (separador, decimal, milhar, prefixo de moeda, delimitador dentro de texto livre). Diagnóstico de um símbolo só deixa os outros invisíveis.
 - `pytest -q` em `skipped` não significa "faltam arquivos": leia a mensagem do skip. Aqui os 30 skips são `conftest.py:11`, falha de autenticação no Postgres.
+- Antes de dizer que um diretório não existe, procure no projeto inteiro, não na raiz do repositório. `docs/decisoes/` mora em `manutencao-sql-analysis/docs/decisoes/`, não em `transicao-manutencao-dados/docs/`.
+- Vírgula entre dígitos perto do fim da linha não é automaticamente decimal: `100,80,0` na `OS1016` (linha 17) é **campo duplo** (`custo_mo=100`, `custo_pecas=80`), não `100.80`. Confirme pela contagem de campos do cabeçalho antes de decidir.
